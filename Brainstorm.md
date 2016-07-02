@@ -12,14 +12,42 @@
 
 ### Org-details
 * logo
+* background-image (optional -- similar to homepage)
 * title
 * description
 * products/services
 * contact information
 * primary purpose
 * secondary purpose
+* website link
 
 ### Org-summary
 * logo
 * title
 * description
+
+## TODOs
+
+* Translations (French) -- SB
+* Testing (TDD) (karma)
+
+## Front-end tech.
+
+* React
+* SCSS w/ imports
+* Webpack
+* Karma (testing)
+* Jade (templating -- maybe, if worth it)
+* CSS frameworks: skeleton (for grids, mostly)
+
+## Visitors Funct.
+
+* Search
+* Browse
+* Application Form
+
+## Admin Funct.
+
+* Add/remove/edit enterprises
+* Approve/reject applications (via email link?)
+* Authentication (OAuth?)
