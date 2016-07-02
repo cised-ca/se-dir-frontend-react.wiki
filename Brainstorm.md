@@ -1,5 +1,6 @@
 ## Main components
 
+* Pagination (for search results, maybe also for enterprise details -- prev/next enterprise. We currently have that on the wordpress prototype)
 * Search form
 * Org-list (list of search results)
 * Org-summary (search result item)
@@ -39,6 +40,7 @@
 * Karma (testing)
 * Jade (templating -- maybe, if worth it)
 * CSS frameworks: skeleton (for grids, mostly)
+* Autocomplete (suggest-as-you-type)
 
 ## Visitors Funct.
 
