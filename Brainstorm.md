@@ -41,6 +41,7 @@
 * Jade (templating -- maybe, if worth it)
 * CSS frameworks: skeleton (for grids, mostly)
 * Autocomplete (suggest-as-you-type)
+* lunr.js (client-side search)
 
 ## Visitors Funct.
 
