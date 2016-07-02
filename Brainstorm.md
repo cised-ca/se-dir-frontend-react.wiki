@@ -53,3 +53,20 @@
 * Add/remove/edit enterprises
 * Approve/reject applications (via email link?)
 * Authentication (OAuth?)
+
+## Backend
+
+### Tech.
+
+* Node
+* Express
+* MongoDB
+
+### Design
+
+* Serve data as an API -- return JSON format.
+
+## Endpoints 
+
+* /enterprise/:NAME  http://example.org/enterprise/reCycle
+* /directory.json (the entire directory data)
